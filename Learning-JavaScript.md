@@ -4,10 +4,11 @@ This course is built with the intent of exposing you the best available resource
 
 I personally maintained this as a guide that helped me to learn JavaScript. The following resources are my personal favorites. Feel free to add your suggestions.
 
-##Prerequisites!
+##Prerequisites
 * Moderate Knowledge of HTML and CSS
 * Love and respect for this technology
 
+##Let's Get Started
 Following are the essential topics to cover.
 
 ###Core JavaScript
