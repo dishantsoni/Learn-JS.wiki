@@ -1,9 +1,13 @@
-# Welcome
-Useful resources that help learn JavaScript
+# Introduction
 
-I am glad that you are here to find out more about learning resources of javascript. I personally maintained this as a guide that helped me to learn JavaScript. The following resources are my personal favourite. Feel free to add your suggestions.
+This course is built with the intent of exposing you the best available resources that help learn each topic of JavaScript.
 
-##Let's Get Started!
+I personally maintained this as a guide that helped me to learn JavaScript. The following resources are my personal favorites. Feel free to add your suggestions.
+
+##Prerequisites!
+* Moderate Knowledge of HTML and CSS
+* Love and respect for this technology
+
 Following are the essential topics to cover.
 
 ###Core JavaScript
