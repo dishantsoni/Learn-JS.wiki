@@ -6,7 +6,7 @@ I am glad that you are here to find out more about learning resources of javascr
 ##Let's Get Started!
 Following are the essential topics to cover.
 
-## Core JavaScript
+###Core JavaScript
 1. Values, Variable and Control Structure
 2. Expressions and Operators
 3. Data Structures : Objects and Arrays
