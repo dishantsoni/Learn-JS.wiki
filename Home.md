@@ -7,7 +7,7 @@ Welcome!! I am glad that you are here to find out more about learning resources 
 
 Topics to cover
 
-Core JavaScript
+## Core JavaScript
 1. Values, Variable and Control Structure
-2. Expressions and Operators
-3. Data Structures : Objects and Arrays
+1. Expressions and Operators
+1. Data Structures : Objects and Arrays
