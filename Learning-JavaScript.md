@@ -21,3 +21,18 @@ Following are the essential topics to cover.
 ### People you should know
 1. [Douglas Crockford](http://javascript.crockford.com/)
 2. [John Resig](http://ejohn.org/)
+3. [Nicholas C. Zakas](https://www.nczonline.net/)
+4. [Brendan Eich](https://brendaneich.com/)
+5. [David Flanagan](http://davidflanagan.com/)
+6. [Paul Irish](http://www.paulirish.com/)
+7. [Addy Osmani](http://addyosmani.com/blog/)
+
+### Books you should read
+1. [JavaScript:The Definitive Guide](https://play.google.com/store/books/details?id=6TAODdEIxrgC&source=productsearch&utm_source=HA_Desktop_US&utm_medium=SEM&utm_campaign=PLA&pcampaignid=MKTAD0930BO1&gl=US&gclid=CMnv-_n_zMkCFTP2Mgodj4kFAg&gclsrc=ds) 
+2. [Eloquent JavaScript](http://eloquentjavascript.net/)
+3. [JavaScript : The Good Parts](https://play.google.com/store/books/details/Douglas_Crockford_JavaScript_The_Good_Parts?id=PXa2bby0oQ0C)
+
+
+### Blogs and Sites I read from
+1. [Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+2. [JavaScript Intro on JS Garden](http://bonsaiden.github.io/JavaScript-Garden/)
