@@ -9,7 +9,7 @@ I personally maintained this as a guide that helped me to learn JavaScript. The 
 * Love and respect for this technology
 
 ##Let's Get Started
-Following are the essential topics to cover.
+Following are the essential topics to cover while learning javascript.
 
 ###Core JavaScript
 1. Values, Variable and Control Structure
@@ -17,7 +17,7 @@ Following are the essential topics to cover.
 3. Data Structures : Objects and Arrays
 
 
-
+##Resources
 ### People you should know
 1. [Douglas Crockford](http://javascript.crockford.com/)
 2. [John Resig](http://ejohn.org/)
