@@ -16,3 +16,8 @@ Following are the essential topics to cover.
 2. Expressions and Operators
 3. Data Structures : Objects and Arrays
 
+
+
+### People you should know
+1. [Douglas Crockford](http://javascript.crockford.com/)
+2. [John Resig](http://ejohn.org/)
