@@ -39,3 +39,4 @@ Following are the essential topics to cover while learning javascript.
 3. [JavaScript on Smashing Magazine](http://www.smashingmagazine.com/tag/javascript/)
 4. [JavaScript Playground](http://javascriptplayground.com/)
 5. [David Walsh's Blog](https://davidwalsh.name/)
+6. [JavaScript on CSS-Tricks](https://css-tricks.com/snippets/javascript/)
