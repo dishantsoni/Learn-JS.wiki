@@ -33,6 +33,9 @@ Following are the essential topics to cover.
 3. [JavaScript : The Good Parts](https://play.google.com/store/books/details/Douglas_Crockford_JavaScript_The_Good_Parts?id=PXa2bby0oQ0C)
 
 
-### Blogs and Sites I read from
+### Blogs and Sites for JavaScript
 1. [Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 2. [JavaScript Intro on JS Garden](http://bonsaiden.github.io/JavaScript-Garden/)
+3. [JavaScript on Smashing Magazine](http://www.smashingmagazine.com/tag/javascript/)
+4. [JavaScript Playground](http://javascriptplayground.com/)
+5. [David Walsh's Blog](https://davidwalsh.name/)
