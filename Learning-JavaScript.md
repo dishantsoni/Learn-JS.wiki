@@ -15,36 +15,36 @@ I personally maintained this as a guide that helped me to learn JavaScript. The 
 Following are the high level outline of the subject matter. I have provided some useful resource along with each topic. I encourage you to find more resources to understand each of these topics.
 
 ### I. Core JavaScript
-1. Values, Variable and Control Structure  [MDN Source](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types)  
-   - Dynamic and Weakly typed [Data Types Explained](http://www.2ality.com/2011/03/javascript-values-not-everything-is.html)
+1. Values, Variable and Control Structure | [MDN Source](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types)  
+   - Dynamic and Weakly typed | [Data Types Explained](http://www.2ality.com/2011/03/javascript-values-not-everything-is.html)
    - var keyword
    - variable scope (global and local)
    - types - String, Boolean, Number, null, undefined, object
    - literals - array, string, boolean, number, object
    - instanceOf
    - if/else , while. for, for in, switch
-2. Expressions and Operators [ Read More ](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Expressions_and_Operators#Expressions)
-3. Functions [See this](http://eloquentjavascript.net/03_functions.html)
+2. Expressions and Operators | [ Read More ](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Expressions_and_Operators#Expressions)
+3. Functions | [See this](http://eloquentjavascript.net/03_functions.html)
    - Defining Functions
    - Functions Parameters
    - agruments object
    - functions as method
    - IIFE
    - closure
-4. Scoping and Hoisting [See this](http://www.adequatelygood.com/JavaScript-Scoping-and-Hoisting.html)
+4. Scoping and Hoisting | [See this](http://www.adequatelygood.com/JavaScript-Scoping-and-Hoisting.html)
 
 ### II. Client Side Scripting
-1. The Window Object
-2. Scripting Document - Learning DOM
+1. The Window Object | [API Reference] (https://developer.mozilla.org/en-US/docs/Web/API/Window)
+2. Scripting Document - Learning DOM |  [DOM Ref](http://krook.org/jsdom/)
    - Selection (getElementById, getElementsByTagName, querySelector etc..)
-   - Manipulation (createElement, createTextNode, insertBefore) [DOM Ref](http://krook.org/jsdom/)
-3. Handling Events [Read More](http://www.quirksmode.org/js/introevents.html)
+   - Manipulation (createElement, createTextNode, insertBefore)
+3. Handling Events | [Read More](http://www.quirksmode.org/js/introevents.html)
    - DOM Events
    - Event Bubbling
    - Event Delegation
 
 ### III. Advanced JavaScript
-1. Prototypal Inheritance
+1. Prototypal Inheritance | [Read More] (http://javascript.crockford.com/prototypal.html)
 2. call, apply, and bind [Read More] (http://codeplanet.io/javascript-apply-vs-call-vs-bind/)
 3. Ajax - XMLHttpRequest [Ajax Basics](https://developer.mozilla.org/en-US/docs/AJAX/Getting_Started)
 4. Design Patterns in JavaScript [Book] (http://addyosmani.com/resources/essentialjsdesignpatterns/book/)
