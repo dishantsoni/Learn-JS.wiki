@@ -73,4 +73,6 @@ Following are the high level outline of the subject matter. I have provided some
 5. [David Walsh's Blog](https://davidwalsh.name/)
 6. [JavaScript on CSS-Tricks](https://css-tricks.com/snippets/javascript/)
 7. [Tuts+](http://code.tutsplus.com/categories/javascript)
-7. [Other great resource to know more about JS - Superhero.js](http://superherojs.com/)
+8. [Other great resource to know more about JS - Superhero.js](http://superherojs.com/)
+9. [NodeSchool - Bunch of beginner tutorials on node, npm and javascript] (http://nodeschool.io/)
+
