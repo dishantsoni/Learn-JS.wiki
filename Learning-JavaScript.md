@@ -12,7 +12,9 @@ I personally maintained this as a guide that helped me to learn JavaScript. The 
 Following are the essential topics to cover while learning javascript.
 
 ###Core JavaScript
-1. Values, Variable and Control Structure [MDN Source](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types)  [Data Types Explained]([Data types explained](http://www.2ality.com/2011/03/javascript-values-not-everything-is.html))
+1. Values, Variable and Control Structure 
+[MDN Source](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types)  
+[Data Types Explained]([Data types explained](http://www.2ality.com/2011/03/javascript-values-not-everything-is.html))
    - Dynamic and Weakly typed
    - var keyword
    - variable scope (global and local)
