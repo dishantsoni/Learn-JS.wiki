@@ -24,14 +24,14 @@ Following are the high level outline of the subject matter. I have provided some
    - instanceOf
    - if/else , while. for, for in, switch
 2. Expressions and Operators | [ Read More ](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Expressions_and_Operators#Expressions)
-3. Functions | [See this](http://eloquentjavascript.net/03_functions.html)
+3. Functions | [Read More](http://eloquentjavascript.net/03_functions.html)
    - Defining Functions
    - Functions Parameters
    - agruments object
    - functions as method
    - IIFE
    - closure
-4. Scoping and Hoisting | [See this](http://www.adequatelygood.com/JavaScript-Scoping-and-Hoisting.html)
+4. Scoping and Hoisting | [Read More](http://www.adequatelygood.com/JavaScript-Scoping-and-Hoisting.html)
 
 ### II. Client Side Scripting
 1. The Window Object | [API Reference] (https://developer.mozilla.org/en-US/docs/Web/API/Window)
@@ -45,9 +45,9 @@ Following are the high level outline of the subject matter. I have provided some
 
 ### III. Advanced JavaScript
 1. Prototypal Inheritance | [Read More] (http://javascript.crockford.com/prototypal.html)
-2. call, apply, and bind [Read More] (http://codeplanet.io/javascript-apply-vs-call-vs-bind/)
-3. Ajax - XMLHttpRequest [Ajax Basics](https://developer.mozilla.org/en-US/docs/AJAX/Getting_Started)
-4. Design Patterns in JavaScript [Book] (http://addyosmani.com/resources/essentialjsdesignpatterns/book/)
+2. call, apply, and bind | [Read More] (http://codeplanet.io/javascript-apply-vs-call-vs-bind/)
+3. Ajax - XMLHttpRequest | [Ajax Basics](https://developer.mozilla.org/en-US/docs/AJAX/Getting_Started)
+4. Design Patterns in JavaScript | [Online Book] (http://addyosmani.com/resources/essentialjsdesignpatterns/book/)
 
 ##Resources
 ### People you should know
