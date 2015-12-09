@@ -18,6 +18,9 @@ Following are the essential topics to cover while learning javascript.
    - variable scope (global and local)
    - types - String, Boolean, Number, null, undefined, object
    - literals - array, string, boolean, number, object
+   - instanceOf
+References : [Data types explained](http://www.2ality.com/2011/03/javascript-values-not-everything-is.html)
+
 2. Expressions and Operators
 3. Data Structures : Objects and Arrays
 4. Functions [See this](http://eloquentjavascript.net/03_functions.html)
