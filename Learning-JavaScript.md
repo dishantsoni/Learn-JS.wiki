@@ -20,7 +20,7 @@ Following are the essential topics to cover while learning javascript.
    - literals - array, string, boolean, number, object
    - instanceOf
 
-**References : **[Data types explained](http://www.2ality.com/2011/03/javascript-values-not-everything-is.html)
+**References:** [Data types explained](http://www.2ality.com/2011/03/javascript-values-not-everything-is.html)
 
 2. Expressions and Operators
 3. Data Structures : Objects and Arrays
