@@ -6,8 +6,9 @@ I personally maintained this as a guide that helped me to learn JavaScript. The 
 
 ##Prerequisites
 * Moderate Knowledge of HTML and CSS
-![Respect It man!!](https://shinetechblog.files.wordpress.com/2013/10/danielbryan.jpg)
 * Like two-time WWE Champion Daniel Bryan, Javascript demands respect
+* ![Respect It man!!](https://shinetechblog.files.wordpress.com/2013/10/danielbryan.jpg)
+
 
 
 ##Let's Get Started
