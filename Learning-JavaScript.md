@@ -50,6 +50,13 @@ Following are the high level outline of the subject matter. I have provided some
 4. Design Patterns in JavaScript | [Online Book] (http://addyosmani.com/resources/essentialjsdesignpatterns/book/)
 
 ##Resources
+
+###Environments
+1. Browser - Use chrome or firefox developer tools
+2. [JSFiddle] (https://jsfiddle.net/)
+3. [JSBin] (https://jsbin.com/?js,console)
+4. [node.js] (https://nodejs.org/en/)
+
 ### People you should know
 1. [Douglas Crockford](http://javascript.crockford.com/)
 2. [John Resig](http://ejohn.org/)
