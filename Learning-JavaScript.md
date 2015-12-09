@@ -9,11 +9,11 @@ I personally maintained this as a guide that helped me to learn JavaScript. The 
 * Love and respect for this technology
 
 ##Let's Get Started
-Following are the essential topics to cover while learning javascript.
+Following are the high level outline of the subject matter. I have provided some useful resource along with each topic. I encourage you to find more resources to understand each of this topic.
 
 ###Core JavaScript
 1. Values, Variable and Control Structure  [MDN Source](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types)  
-   - Dynamic and Weakly typed [Data Types Explained]([Data types explained](http://www.2ality.com/2011/03/javascript-values-not-everything-is.html))
+   - Dynamic and Weakly typed [Data Types Explained](http://www.2ality.com/2011/03/javascript-values-not-everything-is.html)
    - var keyword
    - variable scope (global and local)
    - types - String, Boolean, Number, null, undefined, object
