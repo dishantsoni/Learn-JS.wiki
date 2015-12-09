@@ -2,7 +2,7 @@
 
 This course is built with the intent of exposing you the best available resources that help learn each topic of JavaScript.
 
-I personally maintained this as a guide that helped me to learn JavaScript. The following resources are my personal favorites. Feel free to add your suggestions.
+I personally maintained this as a guide that helped me to learn JavaScript. The following resources are my personal favorites. There are plenty of other resources out there that you could find. Use below list as your starting point if you have almost no background of this language.
 
 ##Prerequisites
 * Moderate Knowledge of HTML and CSS
