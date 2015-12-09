@@ -20,14 +20,14 @@ Following are the high level outline of the subject matter. I have provided some
    - literals - array, string, boolean, number, object
    - instanceOf
    - if/else , while. for, for in, switch
-2. Expressions and Operators
-3. Data Structures : Objects and Arrays
-4. Functions [See this](http://eloquentjavascript.net/03_functions.html)
+2. Expressions and Operators [ Read More ](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Expressions_and_Operators#Expressions)
+3. Functions [See this](http://eloquentjavascript.net/03_functions.html)
    - Defining Functions
    - Functions Parameters
    - agruments object
    - functions as method
-5. Scoping and Hoisting [See this](http://www.adequatelygood.com/JavaScript-Scoping-and-Hoisting.html)
+   - IIFE
+4. Scoping and Hoisting [See this](http://www.adequatelygood.com/JavaScript-Scoping-and-Hoisting.html)
 
 
 ##Resources
