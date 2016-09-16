@@ -38,6 +38,7 @@ Following are the high level outline of the subject matter. I have provided some
 2. Scripting Document - Learning DOM |  [DOM Ref](http://krook.org/jsdom/)
    - Selection (getElementById, getElementsByTagName, querySelector etc..)
    - Manipulation (createElement, createTextNode, insertBefore)
+4. Events and Timing | [Read More](http://javascript.info/tutorial/events-and-timing-depth)
 3. Handling Events | [Read More](http://www.quirksmode.org/js/introevents.html)
    - DOM Events
    - Event Bubbling
